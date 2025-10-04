@@ -1,0 +1,60 @@
+{
+  "name": "college-attendance-pwa",
+  "version": "1.0.0",
+  "description": "Progressive Web App for college attendance with offline capabilities",
+  "main": "index.js",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "export": "next export",
+    "server:dev": "nodemon server/index.js",
+    "server:start": "node server/index.js"
+  },
+  "keywords": [
+    "pwa",
+    "attendance",
+    "college",
+    "offline",
+    "react",
+    "nextjs",
+    "face-recognition"
+  ],
+  "author": "College Attendance Team",
+  "license": "MIT",
+  "dependencies": {
+    "next": "^14.0.0",
+    "react": "^18.0.0",
+    "react-dom": "^18.0.0",
+    "next-pwa": "^5.6.0",
+    "@tensorflow/tfjs": "^4.10.0",
+    "face-api.js": "^0.22.2",
+    "qrcode": "^1.5.3",
+    "qr-scanner": "^1.4.2",
+    "idb": "^7.1.1",
+    "axios": "^1.5.0",
+    "date-fns": "^2.30.0",
+    "react-hook-form": "^7.45.0",
+    "react-query": "^3.39.0",
+    "recharts": "^2.8.0",
+    "tailwindcss": "^3.3.0",
+    "autoprefixer": "^10.4.0",
+    "postcss": "^8.4.0",
+    "framer-motion": "^10.16.0",
+    "react-hot-toast": "^2.4.0",
+    "js-cookie": "^3.0.5"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/react": "^18.0.0",
+    "@types/react-dom": "^18.0.0",
+    "eslint": "^8.0.0",
+    "eslint-config-next": "^14.0.0",
+    "typescript": "^5.0.0",
+    "nodemon": "^3.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
